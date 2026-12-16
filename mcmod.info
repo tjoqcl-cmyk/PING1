@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "fastserverpings",
+    "name": "FastServerPings",
+    "description": "Fast server status pinging with SRV lookup, caching, and latency metrics for 1.8.9.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["vansen"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
